@@ -1,0 +1,9 @@
+# Downloaded source audio (re-downloadable via yt-dlp)
+full_compilation.mp3
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
